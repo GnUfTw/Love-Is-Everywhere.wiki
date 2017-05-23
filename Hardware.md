@@ -1,8 +1,8 @@
 # Arduino Micro
-The [Arduino Micro](https://www.arduino.cc/en/Main/arduinoBoardMicro)...
+The [Arduino Micro](https://www.arduino.cc/en/Main/arduinoBoardMicro) was programmed to display "self love" messages on the LCD display using serial communication. The source code is found in the repository [here](https://github.com/GnUfTw/Love-Is-Everywhere/blob/master/src/happy_display/happy_display.ino). 
 
 # Serial Enabled 16x2 LCD
-The [Serial LCD](https://www.sparkfun.com/products/9395)...
+The [Serial LCD display](https://www.sparkfun.com/products/9395) makes it possible for users to view the "self love" messages that reside in the Arduino's non-volatile memory.
 
 # Enclosure
-The [Big Red Box](https://www.sparkfun.com/products/11366)...
+The [Big Red Box](https://www.sparkfun.com/products/11366) was the enclosure I ended up selecting for the project. A couple reasons for this are that it seems to be quite durable and is weather proof. It should be pretty easy to cut out an area from it's top surface using a Dremel tool so the LCD screen can be viewed easily. Not to mention, there is a nice [proto board](https://www.sparkfun.com/products/13317) that fits perfectly into the enclosure for mounting the Arduino Micro.
