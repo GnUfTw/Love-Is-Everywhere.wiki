@@ -45,3 +45,10 @@ Change directory permissions of _/var/www_ & subdirectories to add group write p
 Recursively change permissions for files in _/var/www_ directory & subdirectory to add group write permissions.
 
 `find /var/www -type f -exec sudo chmod 0664 {} +`
+
+# Adding Environment Variables to Apache Configuration
+I utilized environment variables to hold sensitive information. When a user submits a location they found the project box, they have to include a passphrase (written on the box) to ensure that someone can't enter a location unless they found the box. In my PHP code, I use the getenv() function to validate this passphrase. 
+
+I added an Apache environment variable by adding the following to my _/etc/httpd/conf/httpd.conf_ apache configuration file.
+
+`SetEnv loe_passphrase <the_passphrase_here>`
